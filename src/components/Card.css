@@ -1,0 +1,39 @@
+.card {
+    width: 500px;
+}
+
+.card-img {
+width: 500px;
+    height: 450px;
+}
+
+.card-name {
+    font-size: 32px;
+    max-width: 425px;
+    /* text-align: center; */
+}
+
+.aspects {
+  display: flex;
+  justify-content: center;
+  
+  column-gap: 10px;
+}
+
+.aspects-item {
+    font-size: 28px;
+}
+
+.degree-title {
+    font-size: 30px;
+}
+
+.degree-wrapper {
+  display: flex;
+  justify-content: center;
+  column-gap: 20px;
+}
+
+.degree-item {
+    font-size: 28px;
+}
